@@ -1,0 +1,287 @@
+:root {
+  --main-text: rgb(44, 51, 69);
+  --secondary-text: rgb(87, 100, 126);
+  --dark-red: rgb(242, 58, 60);
+  --light-red: rgb(255, 237, 237);
+  --dark-blue: rgb(46, 105, 255);
+  --light-blue: rgb(241, 245, 255);
+  --table-color: rgb(195, 202, 216);
+  --green-color: rgb(24, 189, 91);
+}
+
+
+.page-center {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f2f4f8;
+}
+
+#successMessage {
+  background: #fff;
+  width: 100%;
+  max-width: 400px; 
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 20px 20px; 
+  text-align: center;
+}
+
+.success-content h1 {
+  font-size: 32px; 
+  margin: 20px 0 60px;
+  color: #000;
+  font-weight: 700;
+}
+
+.success-content p {
+  font-size: 16px;
+  color: #000;
+  margin: 0;
+}
+
+.check-circle {
+  width: 100px;
+  height: 100px;
+  border: 5px solid var(--green-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.check-circle svg {
+  width: 55px;
+  height: 55px;
+  fill: var(--green-color);
+}
+
+/* Hidden class without !important - controlled by specificity */
+.form-group.hidden {
+  display: none;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f2f4f8;
+  color: var(--main-text);
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 30px 10px;
+}
+
+.form-card {
+  background: #fff;
+  width: 100%;
+  max-width: 520px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.form-header {
+  padding: 20px;
+  border-bottom: 1px solid #e5e9f2;
+}
+
+.form-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.form-body {
+  padding: 20px;
+}
+
+
+hr {
+  border: 0;
+  border-top: 1px solid #e5e9f2;
+  margin: 20px 0;
+  width: 100%;
+}
+
+label {
+  font-size: 13px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+label span {
+  color: var(--dark-red);
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 13px;
+  border: 1px solid #d6deee;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  background: #fff;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--dark-blue);
+  outline: none;
+}
+
+small {
+  font-size: 11px;
+  color: var(--secondary-text);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.form-group.half-width {
+  max-width: calc(50% - 6px);
+}
+
+/* Recommend section */
+.recommend-options {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.recommend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--main-text);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+
+.recommend-item:active, 
+.recommend-item:active label {
+  color: var(--dark-blue);
+}
+
+.recommend-item input[type="checkbox"] {
+  margin: 0;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--dark-blue);
+  border: 1px solid var(--table-color);
+}
+
+
+/* Table Styles */
+.reference-chart {
+  width: 100%;
+  table-layout: fixed; 
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 10px;
+  border: none; 
+}
+.reference-chart th, 
+.reference-chart td {
+  border-right: 1px solid var(--table-color);
+  border-bottom: 1px solid var(--table-color);
+  padding: 0;
+  font-size: 13px;
+  height: 36px;
+  box-sizing: border-box; 
+}
+
+.reference-chart th:first-child,
+.reference-chart td:first-child {
+  width: 75px;
+  min-width: 75px;
+  max-width: 75px;
+  text-align: center;
+}
+
+/* 2. THE EMPTY CORNER */
+.reference-chart thead th:first-child {
+  border: none; 
+  background: transparent;
+}
+
+
+.reference-chart thead th:nth-child(2),
+.reference-chart tbody td:first-child {
+  border-left: 1px solid var(--table-color);
+}
+
+.reference-chart thead th:not(:first-child) {
+  border-top: 1px solid var(--table-color);
+}
+
+
+.reference-chart tbody tr:first-child td:first-child {
+  border-top: 1px solid var(--table-color);
+}
+
+
+.reference-chart thead th:nth-child(2) { border-top-left-radius: 5px; }
+.reference-chart thead th:last-child { border-top-right-radius: 5px; }
+.reference-chart tbody tr:first-child td:first-child { border-top-left-radius: 5px; }
+.reference-chart tbody tr:last-child td:first-child { border-bottom-left-radius: 5px; }
+.reference-chart tbody tr:last-child td:last-child { border-bottom-right-radius: 5px; }
+
+/* 6. COLORS & INPUTS */
+.reference-chart th {
+  background: var(--light-blue);
+  font-weight: normal;
+  padding: 10px;
+}
+
+.reference-chart td:first-child {
+  background: var(--light-blue);
+}
+
+.reference-chart input {
+  border: none;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  background: transparent;
+}
+
+
+/* Error styles */
+.form-group.error { background: var(--light-red); }
+.error-message { font-size: 12px; color: var(--dark-red); display: none; }
+.form-group.error .error-message { display: block; }
+
+.form-footer { padding: 20px; }
+button { background: var(--green-color); color: #fff; border: none; padding: 10px 30px; border-radius: 4px; cursor: pointer; }
+
+@media (max-width: 600px) {
+  .two-columns { grid-template-columns: 1fr; }
+  .form-group.half-width { max-width: 100%; }
+}

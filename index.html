@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Details</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="page">
+  <div class="form-card">
+    <div class="form-header">
+      <h2>Customer Details:</h2>
+    </div>
+
+    <form id="customerForm" novalidate>
+      <div class="form-body">
+
+        <div class="form-group" id="nameGroup">
+          <label>Full Name <span>*</span></label>
+          <div class="two-columns">
+            <div><input type="text" id="firstName"><small>First Name</small></div>
+            <div><input type="text" id="lastName"><small>Last Name</small></div>
+          </div>
+          <p class="error-message"></p>
+        </div>
+
+        <div class="form-group" id="addressGroup">
+          <label>Address <span>*</span></label>
+          <input type="text" id="street"><small>Street Address</small>
+          <input type="text" id="street2"><small>Street Address Line 2</small>
+          <div class="two-columns">
+            <div><input type="text" id="city"><small>City</small></div>
+            <div><input type="text" id="state"><small>State / Province</small></div>
+          </div>
+          <input type="text" id="zip"><small>Postal / Zip Code</small>
+          <p class="error-message"></p>
+        </div>
+
+        <div class="form-group half-width" id="phoneGroup">
+          <label>Phone Number <span>*</span></label>
+          <input type="text" id="phone" placeholder="(000) 000-0000">
+          <p class="error-message"></p>
+        </div>
+
+        <div class="form-group half-width" id="emailGroup">
+          <label>E-mail</label>
+          <input type="email" id="email" placeholder="ex: email@yahoo.com">
+          <p class="error-message"></p>
+        </div>
+
+        <hr>
+
+        <div class="form-group half-width" id="hearGroup">
+          <label>How did you hear about us? <span>*</span></label>
+          <select id="hearAbout">
+            <option value="">Please Select</option>
+            <option>None</option>
+            <option>Newspaper</option>
+            <option>Internet</option>
+            <option>Magazine</option>
+            <option>Other</option>
+          </select>
+          <p class="error-message"></p>
+        </div>
+
+        <div class="form-group hidden" id="otherGroup">
+          <label>Other <span>*</span></label>
+          <input type="text" id="otherInput">
+          <p class="error-message"></p>
+        </div>
+
+        <div class="form-group">
+          <label>Feedback about us:</label>
+          <textarea rows="4"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Suggestions if any for further improvement:</label>
+          <textarea rows="4"></textarea>
+        </div>
+
+     <div class="form-group">
+  <label>Will you be willing to recommend us?</label>
+  <div class="recommend-options">
+    <div class="recommend-item">
+      <input type="checkbox" id="yes" name="recommend">
+      <label for="yes">Yes</label>
+    </div>
+    <div class="recommend-item">
+      <input type="checkbox" id="maybe" name="recommend">
+      <label for="maybe">Maybe</label>
+    </div>
+    <div class="recommend-item">
+      <input type="checkbox" id="no" name="recommend">
+      <label for="no">No</label>
+    </div>
+  </div>
+</div>
+
+        <table class="reference-chart">
+  <thead>
+    <tr>
+      <th></th>
+      <th>Full Name</th>
+      <th>Address</th>
+      <th>Contact Number</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td><input type="text"></td>
+      <td><input type="text"></td>
+      <td><input type="text"></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td><input type="text"></td>
+      <td><input type="text"></td>
+      <td><input type="text"></td>
+    </tr>
+  </tbody>
+</table>
+
+
+      <div class="form-footer">
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="customer.js"></script>
+</body>
+</html>
